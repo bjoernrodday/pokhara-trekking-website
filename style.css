@@ -51,3 +51,7 @@ dl div{display:flex;justify-content:space-between;gap:1em;border-top:1px solid #
 .big{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:#11181a}.big[open]{display:flex}.big img{width:100%;height:100%;object-fit:contain}
 .big button{position:absolute;border:0;background:rgba(17,24,26,.6);color:#fff;font:36px/1 Georgia,serif;width:52px;height:52px;cursor:pointer}.big .bp{left:0;top:calc(50% - 26px)}.big .bn{right:0;top:calc(50% - 26px)}.big .bx{right:0;top:0}.big button:focus-visible{outline:3px solid #fff;outline-offset:-4px}
 @media(max-width:760px){.photos{padding-top:44px}.photos>p{padding:8px 20px 0;font-size:14.5px}.gal{columns:3;column-gap:3px}.gal a{margin-bottom:3px}.gal.on,.gal .col{gap:3px}}
+/* Bildnachweis klein und zurückhaltend (Björn, 25.12.2026) */
+.cr,.photos>p{font-size:12px;color:#5d6b64}.cr a,.photos>p a{border:0;text-decoration:none}.cr a:hover,.photos>p a:hover{text-decoration:underline}.photos>p{padding-top:6px}.hero figcaption{padding:2px 9px 3px;font-size:12px;line-height:1.5;background:rgba(20,28,24,.5)}.hero .cr{color:#fff}
+@media(max-width:760px){.cr,.photos>p{font-size:11.5px}}
+.ph .cr,.row .cr{display:block;margin-top:1px}
