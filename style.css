@@ -55,3 +55,7 @@ dl div{display:flex;justify-content:space-between;gap:1em;border-top:1px solid #
 .cr,.photos>p{font-size:12px;color:#5d6b64}.cr a,.photos>p a{border:0;text-decoration:none}.cr a:hover,.photos>p a:hover{text-decoration:underline}.photos>p{padding-top:6px}.hero figcaption{padding:2px 9px 3px;font-size:12px;line-height:1.5;background:rgba(20,28,24,.5)}.hero .cr{color:#fff}
 @media(max-width:760px){.cr,.photos>p{font-size:11.5px}}
 .ph .cr,.row .cr{display:block;margin-top:1px}
+/* Handy: Bilderreihen zum Wischen ohne Balken, der lag sonst auf dem Bildnachweis (Björn, 25.12.2026) */
+.row{scrollbar-width:none;-ms-overflow-style:none}.row::-webkit-scrollbar{display:none}
+@media(max-width:760px){.row{padding-bottom:6px}}
+@media(max-width:760px){.row figcaption{padding-left:var(--g)}}
