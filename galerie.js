@@ -3,6 +3,7 @@
   var g=document.querySelector('.gal'); if(!g) return;
   var items=[].slice.call(g.children), last=0;
   function r(a){var i=a.querySelector('img');return i.getAttribute('height')/i.getAttribute('width')}
+  function ram(a){return /\bRam\b/.test(a.querySelector('img').alt)}
   function lay(){
     var n=innerWidth>1700?7:innerWidth>1100?6:innerWidth>760?5:3; if(n===last) return; last=n;
     var c=[],h=[],i,j,k,l; for(i=0;i<n;i++){c.push([]);h.push(0)}
@@ -12,6 +13,8 @@
       for(k=0;k<c[i].length;k++)for(l=0;l<c[j].length;l++){var m=r(c[i][k])-r(c[j][l]),q=Math.abs(d-2*m);if(m>0&&q<d-.02&&(!best||q<best[0]))best=[q,k,l,m]}
       if(!best) break; var x=c[i][best[1]];c[i][best[1]]=c[j][best[2]];c[j][best[2]]=x;h[i]-=best[3];h[j]+=best[3];
     }
+    // Zwei Fotos mit Ram nicht direkt untereinander: das zweite wandert ans Spaltenende
+    c.forEach(function(a){for(var i=1;i<a.length-1;i++)if(ram(a[i])&&ram(a[i-1])){a.push(a.splice(i,1)[0]);break}});
     g.textContent='';g.style.setProperty('--n',n);
     c.forEach(function(a){var e=document.createElement('div');e.className='col';a.forEach(function(x){e.appendChild(x)});g.appendChild(e)});g.classList.add('on');
   }
