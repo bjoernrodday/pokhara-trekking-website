@@ -57,3 +57,4 @@ dl div{display:flex;justify-content:space-between;gap:1em;border-top:1px solid #
 .ph .cr,.row .cr{display:block;margin-top:1px}
 /* Handy: Bilderreihen zum Wischen, der Scrollbalken liegt mit Abstand unter dem Bildnachweis (Björn, 25.12.2026) */
 @media(max-width:760px){.row{padding-bottom:24px}.row figcaption{padding-left:var(--g)}}
+.ch>.modi_khola img{object-position:50% 35%}.ch>.modi_khola+.row{margin-top:14px}
