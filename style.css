@@ -58,3 +58,12 @@ dl div{display:flex;justify-content:space-between;gap:1em;border-top:1px solid #
 /* Handy: Bilderreihen zum Wischen, der Scrollbalken liegt mit Abstand unter dem Bildnachweis (Björn, 25.12.2026) */
 @media(max-width:760px){.row{padding-bottom:24px}.row figcaption{padding-left:var(--g)}}
 .ch>.modi_khola img{object-position:50% 35%}.ch>.modi_khola+.row{margin-top:14px}
+/* Galerie wächst mit: Knopf für weitere Fotos (Björn, 31.12.2026) */
+.more{display:block;margin:0 auto;padding:22px 24px;border:0;background:none;color:#1c4f70;font-family:inherit;font-size:21px;font-weight:600;line-height:1.3;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px;cursor:pointer}.more[hidden]{display:none}.more:focus-visible{outline:3px solid #1c4f70;outline-offset:-6px}
+@media(max-width:760px){.more{width:100%;font-size:18px;padding:18px 20px}}
+/* Rams Touren zum Aufklappen (Björn, 31.12.2026) */
+.treks{display:grid;grid-template-columns:2fr 3fr;gap:6vw;padding:7vw var(--g) 0}.treks h2{font-size:clamp(34px,5vw,84px);margin-bottom:.5em}.treks>div>p{max-width:26em}.treks>div>p+p{margin-top:.8em}
+.treks details{border-top:1px solid #cfd6d2}.treks details:last-child{border-bottom:1px solid #cfd6d2}.treks summary{display:grid;grid-template-columns:1fr 13em 1em;gap:1em;align-items:baseline;padding:15px 0;cursor:pointer;list-style:none}.treks summary::-webkit-details-marker{display:none}
+.treks h3{font-size:22px;font-weight:600;line-height:1.3}.treks summary:hover h3{text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:1px}.treks .facts{display:grid;grid-template-columns:1fr 1fr;gap:1em}.treks .facts span{margin:0}.treks summary:after{content:"+";font-size:26px;line-height:1;color:#1c4f70;text-align:right}.treks [open] summary:after{content:"–"}.treks summary:focus-visible{outline:3px solid #c4602f;outline-offset:2px}
+.tag{padding:0 2em 24px 0}.tag>p{max-width:34em}.tag ol{list-style:none;counter-reset:t;margin-top:.8em}.tag li{counter-increment:t;display:grid;grid-template-columns:4.2em 1fr;padding:3px 0}.tag li:before{content:"Day " counter(t);color:#46574f}
+@media(max-width:760px){.treks{display:block;padding-top:44px}.treks>div+div{margin-top:26px}.treks summary{grid-template-columns:1fr 1em;gap:0 1em}.treks h3{font-size:19px}.treks .facts{grid-row:2;display:block}.treks .facts span{margin-left:1.2em}.tag{padding-right:0}}
